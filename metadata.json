@@ -1,0 +1,5 @@
+{
+  "name": "Copy of OCR Text Extractor",
+  "description": "An application that allows users to upload an image, extract text from it using OCR powered by Gemini, and copy the extracted text to the clipboard.",
+  "requestFramePermissions": []
+}

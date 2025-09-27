@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "OCR Text Extractor",
+  "description": "Right-click an image or select an area on the page to extract text using Gemini AI.",
+  "version": "1.0",
+  "permissions": [
+    "contextMenus",
+    "notifications",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "OCR Text Extractor"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content-script.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

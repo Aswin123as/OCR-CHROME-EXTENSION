@@ -1,0 +1,20 @@
+#ocr-selection-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 99999998;
+    cursor: crosshair;
+}
+
+#ocr-selection-box {
+    position: fixed;
+    background: rgba(14, 165, 233, 0.2); /* sky-500/20 */
+    border: 2px solid #0ea5e9; /* sky-500 */
+    box-sizing: border-box;
+    z-index: 99999999;
+    display: none;
+    pointer-events: none; /* Allows clicks to pass through if needed, though we capture them */
+}
